@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - sound_stream_now (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - sound_stream_now (from `.symlinks/plugins/sound_stream_now/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  sound_stream_now:
+    :path: ".symlinks/plugins/sound_stream_now/ios"
+
+SPEC CHECKSUMS:
+  Flutter: f04841e97a9d0b0a8025694d0796dd46242b2854
+  sound_stream_now: dc25979946047a4d0e8191d8b2024887493178a5
+
+PODFILE CHECKSUM: f567b6369f8842e77ccf6611a4baf3e2181f3f05
+
+COCOAPODS: 1.11.3

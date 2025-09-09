@@ -1,0 +1,25 @@
+name: sound_stream_now
+description: A Flutter plugin for streaming audio data from Mic and data to Audio engine without using a file.
+version: 1.0.2
+homepage: https://github.com/CasperPas/flutter-sound-stream
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: vn.casperpas.sound_stream_now
+        pluginClass: SoundStreamPlugin
+      ios:
+        pluginClass: SoundStreamPlugin
